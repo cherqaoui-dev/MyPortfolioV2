@@ -10,4 +10,4 @@ technologies:
   - Javascript
 ---
 
-Building a web app that Create/Manage/Send employees salaries as a gig at HR Expert.
+Building a web app that creates, manages and sends employee salaries as a gig at HR Expert.

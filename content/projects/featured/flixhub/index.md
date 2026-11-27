@@ -10,4 +10,4 @@ technologies:
   - 'Tailwind CSS'
 ---
 
-A Self Generated website that contains informations about all the movies ever created. Plus you can create multiple watchlists and share them with your friends.
+A Self Generated website that contains information about all the movies ever created. Plus you can create multiple watchlists and share them with your friends.

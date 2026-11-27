@@ -10,4 +10,4 @@ technologies:
   - Javascript
 ---
 
-Web app which give you the ability to manage multiple media player apps and their audio lists.
+Web app which gives you the ability to manage multiple media player apps and their audio lists.

@@ -6,5 +6,5 @@ company: 'Freelance'
 title: 'Game developer'
 tasks:
   - 'Create and launch an HTML5 Game using game engine cocos2D.'
-  - 'Create and launch a 2D games targeting Android plateform.'
+  - 'Create and launch 2D games targeting Android platform.'
 ---

@@ -6,5 +6,5 @@ company: 'HR Expert'
 title: 'JEE Web Developer'
 tasks:
   - 'Maintaining & adding features into existing code bases.'
-  - 'JAVA EE web application to manage salaries, send emails to employee.'
+  - 'JAVA EE web application to manage salaries, send emails to employees.'
 ---

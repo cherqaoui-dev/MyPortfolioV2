@@ -1,56 +1,42 @@
-<!-- AUTO-GENERATED-CONTENT:START (STARTER) -->
-<p align="center">
-  <a href="https://www.gatsbyjs.com">
-    <img alt="Gatsby" src="https://www.gatsbyjs.com/Gatsby-Monogram.svg" width="60" />
-  </a>
-</p>
-<h1 align="center">
-  Gatsby's Portfolio V2
-</h1>
-<p align="center">
-  <a href="https://cherqaoui.dev" target="_blank">
-    <img src="https://api.netlify.com/api/v1/badges/1963b488-7b78-48c9-9e2d-6fb5e47ab3af/deploy-status" alt="Netlify Status" />
-  </a>
-</p>
+# Portfolio (static)
 
-![demo](https://raw.githubusercontent.com/cherqaoui-dev/MyPortfolioV2/master/static/demo.png)
+Static version of the portfolio: HTML, CSS and a little JavaScript, built from Markdown with no npm dependencies.
 
-## 🛠 Installation & Set Up
+## Before the first build
 
-1. Install the Gatsby CLI
+Set `contact.email` in `site.config.mjs`. The build stops until it is set.
 
-   ```sh
-   npm install -g gatsby-cli
-   ```
+## Use
 
-2. Install and use the correct version of Node using [NVM](https://github.com/nvm-sh/nvm)
+    npm start          # build, then preview at http://localhost:8080
+    npm run build      # write the site to dist/
 
-   ```sh
-   nvm install
-   ```
+Node 18 or later. Opening dist/index.html directly from disk will not work, because asset paths start with "/".
 
-3. Install dependencies
+## Edit
 
-   ```sh
-   yarn
-   ```
+| What | Where |
+|---|---|
+| Text, jobs, projects | `content/` |
+| Title, description, email, links, resumes, GTM ID | `site.config.mjs` |
+| Design | `src/styles/main.css` |
+| Behaviour | `src/scripts/main.js` |
+| Markup | `src/templates/` |
 
-4. Start the development server
+Content supports frontmatter strings and lists, paragraphs and `[text](url)` links. The build stops on other Markdown.
 
-   ```sh
-   npm start
-   ```
+New or changed images: run `npm run images` (needs Python with Pillow 11.3 or later for AVIF) and commit `static/img/`.
 
-## 🚀 Building and Running for Production
+The share image (`static/og.jpg`) is a fixed file. Replace it if your name or slogan changes.
 
-1. Generate a full static production build
+## Deploy (Netlify)
 
-   ```sh
-   npm run build
-   ```
+`netlify.toml` provides the build command and publish directory. Leave the base directory empty.
 
-1. Preview the site as it will appear once deployed
+## Analytics
 
-   ```sh
-   npm run serve
-   ```
+Google Tag Manager (`GTM-KSXWG3XQ`) loads after the page load event, and not on localhost.
+
+## Fonts
+
+The SF Mono file's embedded licence limits it to Apple-branded applications. Consider replacing it with an openly licensed monospace font. Also confirm you hold a web licence for Calibre.
