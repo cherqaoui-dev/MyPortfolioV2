@@ -3,7 +3,7 @@ number: 3
 title: 'Streamify'
 cover: './screenshot.png'
 github: '#'
-external: 'https://streamify.voidx.dev'
+external: '#'
 technologies: 
   - 'Laravel'
   - 'Tailwind CSS'

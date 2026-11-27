@@ -3,7 +3,7 @@ number: 1
 title: 'Popcorn Time Angular'
 cover: './screenshot.png'
 github: '#'
-external: 'https://popcorntime.voidx.dev'
+external: '#'
 technologies: 
   - 'Spring Boot'
   - 'Angular'

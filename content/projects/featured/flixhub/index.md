@@ -3,7 +3,7 @@ number: 2
 title: 'Flixhub'
 cover: './screenshot.png'
 github: '#'
-external: 'https://flixhub.voidx.dev'
+external: '#'
 technologies: 
   - 'Laravel'
   - 'Vue.js'

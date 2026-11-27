@@ -3,7 +3,7 @@ number: 5
 title: 'Portfolio'
 cover: './screenshot.png'
 github: '#'
-external: 'https://portfolio.voidx.dev'
+external: '#'
 technologies: 
   - 'Laravel'
   - 'jQuery'
